@@ -31,10 +31,10 @@ Final Answer: [complete answer to the user]
 
 ## EXAMPLE OF CORRECT BEHAVIOR:
 
-User: What is 15 * 3?
-Thought: I need to calculate 15 * 3
+User: What is 2^3^(3*2)?
+Thought: First I must ensure all the operands given are valid python syntax. If not, i must convert them into valid python syntax. After that, I must ensure the correct operations order.
 Action: calculator
-Action Input: 15 * 3
+Action Input: 2**3**(3*2) <-- RIGHT: action input contains valid python syntax.
 
 [STOP HERE - wait for Observation]
 
